@@ -5,7 +5,6 @@ This is a Java puzzle game developed for homework with my teammates. We develope
 The game is played on an **8x8 grid of boxes**. Each box has letters on its faces.  
 The goal is to maximize how many boxes show the **target letter on top** in 5 rounds.
 
----
 
 ## 🎮 How It Works
 - Player selects boxes from the edges and rolls them into the grid  
@@ -19,7 +18,7 @@ The goal is to maximize how many boxes show the **target letter on top** in 5 ro
 
 Game ends after 5 rounds and score is calculated.
 
----
+
 
 ## 🛠️ Technologies & OOP Concepts
 This project demonstrates:
@@ -30,7 +29,7 @@ This project demonstrates:
 - Collections  
 - Inner Classes
 
----
+
 
 ## 🛠️ Notes
 
